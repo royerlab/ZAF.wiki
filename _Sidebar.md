@@ -1,3 +1,6 @@
-# list 1
-* test 
-* test 2
+# * test A
+* sub 1
+    * sub 2
+
+# * test B
+.. * test 2
