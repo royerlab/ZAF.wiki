@@ -14,7 +14,6 @@ The frame design is important because it will be the "body" of you robot. The co
 There is many way to use the steel brackets to buildup your robot. On the following figure we give you exemple of how to use the steel brackets to fortify the structure but also build custom support for the electronics. Do not hesitate to you use them intensively to get a robust structure.  
 
 ![](https://user-images.githubusercontent.com/45827938/81756251-194dd280-9470-11ea-8555-d830b9828f8b.png)
-
 * A. Corner of our ZAF frame with a corner cube.
 * B & C. Exemple os how to use the steel brackets to reinforce the structure.
 * D. We used the corner steel brackets and a small Makerbeam to create a support for the electronics component.
