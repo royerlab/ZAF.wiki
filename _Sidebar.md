@@ -1,5 +1,5 @@
-* [Hardware ](https://github.com/royerlab/ZAF/wiki/Hardware)
-    * [Frame ](https://github.com/royerlab/ZAF/wiki/Frame)
+* [Hardware ](https://github.com/royerlab/ZAF/wiki/Hardware) <br/>
+    * [Frame ](https://github.com/royerlab/ZAF/wiki/Frame)<br/>
     * [Food container Servo ](https://github.com/royerlab/ZAF/wiki/Servo---Food-container)
     * [Pumps & Valve ](https://github.com/royerlab/ZAF/wiki/Pumps---Valve)
     * [Safety ](https://github.com/royerlab/ZAF/wiki/Safety-pump-and-sensor)
