@@ -1,9 +1,9 @@
-* [Hardware ](https://github.com/royerlab/ZAF/wiki/Hardware) <br/>
-    * [Frame ](https://github.com/royerlab/ZAF/wiki/Frame)<br/>
-    * [Food container Servo ](https://github.com/royerlab/ZAF/wiki/Servo---Food-container)
-    * [Pumps & Valve ](https://github.com/royerlab/ZAF/wiki/Pumps---Valve)
-    * [Safety ](https://github.com/royerlab/ZAF/wiki/Safety-pump-and-sensor)
-    * [Tubing ](https://github.com/royerlab/ZAF/wiki/Tubing)
+* [Hardware ](https://github.com/royerlab/ZAF/wiki/Hardware)       
+     * [Frame ](https://github.com/royerlab/ZAF/wiki/Frame)  
+     * [Food container Servo ](https://github.com/royerlab/ZAF/wiki/Servo---Food-container)
+     * [Pumps & Valve ](https://github.com/royerlab/ZAF/wiki/Pumps---Valve)
+     * [Safety ](https://github.com/royerlab/ZAF/wiki/Safety-pump-and-sensor)
+     * [Tubing ](https://github.com/royerlab/ZAF/wiki/Tubing)
 
 * [Electronics ](https://github.com/royerlab/ZAF/wiki/Electronics)
     * [Motor drivers ](https://github.com/royerlab/ZAF/wiki/Motor-drivers)
