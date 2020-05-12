@@ -1,6 +1,6 @@
 # Welcome to the ZAF wiki!
 
-ZAF is named for Zebrafish Automatic Feeding, it is open access devise and easy to build with commercially available.
+ZAF is named for Zebrafish Automatic Feeding, it is an easy to build device that feed your fish without any supervision. ZAF is open access and easy to build with commercially available products. 
 
 
 You will find the details protocol to build your own ZAF. 
