@@ -7,4 +7,4 @@ The frame must contain
 * ii. Some support bar for the pumps and valve.
 * iii. A food/water mixing space that can have a water container, servo and food container support.
 
-![Frame schemes and general information ](https://github.com/royerlab/ZAF/files/4618766/Frame.scheme.pdf)
+![Frame schemes ](https://user-images.githubusercontent.com/45827938/81752630-aee46480-9466-11ea-9efd-c651660d243c.jpeg)
