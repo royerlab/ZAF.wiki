@@ -9,7 +9,7 @@ In the presented system we have one valve and four pumps (see scheme bellow) :
 * Pump food 1 & Pump food 2 --> Two pump for the water and food distribution to the fish tanks (feeding to 16 tanks).
 * Water in --> One pump to bring the water 
 * Mixing --> One air pump to stir the food in the water. 
-![](https://user-images.githubusercontent.com/45827938/81871543-e1f12b80-952c-11ea-802e-49331cbaa5dd.png)
+![](https://user-images.githubusercontent.com/45827938/81872420-8d4eb000-952e-11ea-8b1e-ebe4aa750538.png)
 * A. Model of the micro gears pump used, with the in and out pipe.
 * B. View of the three top pumps attached with nylon cable tie. 
 * C. Bottom pump and valve.  
