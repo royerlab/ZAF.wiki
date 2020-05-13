@@ -21,7 +21,7 @@
     * [How to use ](https://github.com/royerlab/ZAF/wiki/How-to-use)
     * [ZAF calibration ](https://github.com/royerlab/ZAF/wiki/ZAF-Calibration)
 
-* [Home ](https://github.com/royerlab/ZAF/wiki)
+
 
 ### ZAF Next
 ***
