@@ -8,7 +8,7 @@
      * [Food container Servo ](https://github.com/royerlab/ZAF/wiki/Servo-and--Food-container)
      * [Pumps & Valve ](https://github.com/royerlab/ZAF/wiki/Pumps-and-valve-installation)
      * [Food and mixing container](https://github.com/royerlab/ZAF/wiki/Food-mixing-container)
-     * [Safety ](https://github.com/royerlab/ZAF/wiki/Safety-pump-and-sensor)
+     * [Safety pump and sensor ](https://github.com/royerlab/ZAF/wiki/Safety-pump-and-sensor)
      * [Tubing ](https://github.com/royerlab/ZAF/wiki/Tubing)
 
 * [ZAF - Electronics ](https://github.com/royerlab/ZAF/wiki/Electronics)
