@@ -13,8 +13,7 @@
 
 * [ZAF - Electronics ](https://github.com/royerlab/ZAF/wiki/Electronics)
     * [Motor drivers ](https://github.com/royerlab/ZAF/wiki/Motor-drivers)
-    * [Hat bord ](https://github.com/royerlab/ZAF/wiki/Hat)
-    * [Raspberry Pi](https://github.com/royerlab/ZAF/wiki/Raspberry-Pi)
+    * [Raspberry Pi and Servo Hat Board](https://github.com/royerlab/ZAF/wiki/Raspberry-Pi-and-Servo-Hat-Board)
     * [Screen ](https://github.com/royerlab/ZAF/wiki/Screen)
 
 * [ZAF - Software ](https://github.com/royerlab/ZAF/wiki/Software)
