@@ -13,4 +13,4 @@ In the [main scheme ](https://github.com/royerlab/ZAF/wiki/Electronics) you can 
 * The final motor drive to water out 1 and water out 2 pumps (the pump distributing the mix food and water to the tanks)
 These indication but it can to maximise the next connection. 
 
-**Keep in mind** ZAF is adaptable and extra motor driver can be connected to have additional pump.
+**Keep in mind ZAF is adaptable and extra motor driver can be connected to have additional pump** 
