@@ -12,6 +12,7 @@
      * [Tubing ](https://github.com/royerlab/ZAF/wiki/Tubing)
 
 * [ZAF - Electronics ](https://github.com/royerlab/ZAF/wiki/Electronics)
+    * [Wire connection ](https://github.com/royerlab/ZAF/wiki/Wire-connection)
     * [Motor drivers ](https://github.com/royerlab/ZAF/wiki/Motor-drivers)
     * [Raspberry Pi and Servo Hat Board](https://github.com/royerlab/ZAF/wiki/Raspberry-Pi-and-Servo-Hat-Board)
     * [Screen ](https://github.com/royerlab/ZAF/wiki/Screen)
