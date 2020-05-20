@@ -1,4 +1,4 @@
-### Time to plugin our micro computer and the servo hat.
+### Time to plugin the micro computer and the servo hat.
 
 For ZAF you need to use a Raspberry Pi 3 B+. We used a [kit](https://www.amazon.com/CanaKit-Raspberry-Premium-Clear-Supply/dp/B07BC7BMHY/ref=sr_1_fkmr0_2?keywords=raspberry+pi+wifiaspberry+pi+kit&qid=1558744967&s=gateway&sr=8-2-fkmr0), to get a case to attached the raspberry on ZAF structure using [velcro ](https://www.uline.com/Product/Detail/S-5751/Velcro-Brand-Tape/Velcro-Brand-Combo-Industrial-Strips-Pack-2-x-15-Black) as described in the [tubing section ](https://github.com/royerlab/ZAF/wiki/Tubing) and some useful cable. To setup your Raspberry Pi please go [here ](https://www.raspberrypi.org/help/quick-start-guide/2/). 
 
