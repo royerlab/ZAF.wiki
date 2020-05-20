@@ -13,5 +13,4 @@ The manuals for ZAF and ZAF-Next are divided in three main part
 * The hardware
 * The electronics
 * ZAF control software
-
 ![]((https://user-images.githubusercontent.com/45827938/82408747-2004b880-9a21-11ea-914c-9518e047c057.png)
