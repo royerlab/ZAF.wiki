@@ -6,7 +6,7 @@ The main limitation of ZAF is the precise control of the amount of food. ZAF dis
  
 After ZAF is you feel adventurous we strongly recommend you to build ZAF-Next, a slightly more complex robot to build.
 
-You will find the details protocol to build your own ZAF and ZAF next. They are charing some common part, indeed we designed ZAF-Next to be a plugin for ZAF. Thus, even though we present two independents manual for both of them, they share some common modules like the food mixing and the pumps.
+You will find the details protocol to build your own ZAF and ZAF-Next. They are charing some common part, indeed we designed ZAF-Next to be a plugin for ZAF. Thus, even though we present two independents manual for both of them, they share some common modules like the food mixing and the pumps.
 
 The manuals for ZAF and ZAF-Next are divided in three main part 
 
