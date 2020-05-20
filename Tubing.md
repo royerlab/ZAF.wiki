@@ -17,7 +17,7 @@ THe Panel is made of [polycarbonate plastic sheet](https://www.amazon.com/Polyca
 
 All together it is very easy to assembled by following the indication on the next figure. On the right it is a picture of one of the panel inside our fish facility. To then fastened the panel we used [velcro ](https://www.uline.com/Product/Detail/S-5751/Velcro-Brand-Tape/Velcro-Brand-Combo-Industrial-Strips-Pack-2-x-15-Black).
 
-**Remember like every tubes in the setup, ALL the output tubes must have the same length**
+**Remember like each tubes in the setup, ALL the output tubes must have the same length**
 
 ![](https://user-images.githubusercontent.com/45827938/82101150-8d7eb500-96c0-11ea-92d5-c3d2b36314c2.png)
  
