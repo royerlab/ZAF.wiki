@@ -7,8 +7,9 @@ In these section we will describe how to positioned the pumps and the valve in Z
 
 In the presented system we have one valve and four pumps (see scheme bellow) : 
 * Pump food 1 & Pump food 2 --> Two pump for the water and food distribution to the fish tanks (feeding to 16 tanks).
-* Water in --> One pump to bring the water 
+* Water in --> One pump to bring the water.
 * Mixing --> One air pump to stir the food in the water. 
+* Air pump --> to mix the food and water.
 ![](https://user-images.githubusercontent.com/45827938/81872420-8d4eb000-952e-11ea-8b1e-ebe4aa750538.png)
 * A. Model of the micro gears pump used, with the in and out pipe.
 * B. View of the three top pumps attached with nylon cable tie. 
