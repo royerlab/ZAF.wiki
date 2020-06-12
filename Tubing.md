@@ -1,6 +1,6 @@
 ### Ready to gives tubes to your ZAF?
 
-Tubing is an essential element of ZAF. Indeed it is the essential element to deliver food to the tanks and must be assemble with precaution. Here we provide general considerations and advices on the tubing for your own ZAF and give more details instruction to constitute the tubing splitter panel. 
+Tubing is an essential element of ZAF because that's how the food gets delivered to the tanks. Therefore, you must be very careful to assemble the tubing carefully to make sure that the different elements, tubes, splitters, connectors are well bound together. Here we provide general considerations and advices on how to set up the tubing for your own ZAF, and give detailed instructions on how to build the tubing splitter panel. 
 
 ### Tubing
 We used two types of tubes,  [type 1 ](https://www.amazon.com/Flexible-Airline-Tubing-Aquariums-25-Feet/dp/B01LBV5EDE?th=1) for the connection of the pumps valve and food flask inside ZAF and another [type 2](https://www.amazon.com/dp/B07THGJCXS/ref=sspa_dk_detail_5?pd_rd_i=B07THGJCXS&pd_rd_r=c901b993-f0a7-4d23-a519-9401fd5a6044&pd_rd_w=jZX9v&pd_rd_wg=HZ27P&pf_rd_p=45a72588-80f7-4414-9851-786f6c16d42b&pf_rd_r=W4D6VXFJ0XSJ88AA6G11&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUExNFpQOTVON1JPVzcmZW5jcnlwdGVkSWQ9QTA2Njk1NzgyOFVFUjkyWVJYWTdIJmVuY3J5cHRlZEFkSWQ9QTA5MDE5NTQyNDYyNUZSTDBXUTlVJndpZGdldE5hbWU9c3BfZGV0YWlsJmFjdGlvbj1jbGlja1JlZGlyZWN0JmRvTm90TG9nQ2xpY2s9dHJ1ZQ==) to hook up the tanks and the splitter panel. 
