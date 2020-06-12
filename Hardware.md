@@ -1,8 +1,10 @@
 ### Build your automatic feeder structure and place the component
 
-As already motioned ZAF can be build only we commercially available product. Additionally ZAF doesn't require many adjustment and heavy tools. Most of the tools we will use are usually common in an academic lab. 
+As already motioned ZAF is desiged to be built by simple assembly of commercially available parts. Additionally, ZAF doesn't require difficult adjustments and or the operation of heavy tools. Most of the tools we will use are usually common in an academic lab. 
 
-With all the material available ZAF can be build in two to three days from the electronic to software installation the software, or may be less depending on your D.I.Y skills!
+Assuming that you have received all the parts you can build ZAF in two to three days, starting from the electronics, to software installation. To a large extent the speed at which you can build ZAF will depend on your D.I.Y skills!
+
+_Merlin: consider taking a photo on a white or uniform background to make it easy to see the details_ 
 
 ![](https://user-images.githubusercontent.com/45827938/81744571-3d051e80-9458-11ea-9330-baf253785d99.jpg)
 
