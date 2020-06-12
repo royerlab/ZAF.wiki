@@ -10,7 +10,7 @@ We will describe in this section how to connect together the different component
 
 All the pumps and valve connected to the motor drivers are plugged on a 12 volts 10 amps [power supply converter ](https://www.amazon.com/ALITOVE-100-240V-Converter-Transformer-5-5x2-1mm/dp/B07MXXXBV8/ref=sr_1_24?keywords=12v+power+supply&qid=1558743571&s=gateway&sr=8-24-spell). To help stabilise the voltage and reduce voltage ripples due to the motors turning on and off, we connected 1000uF capacitors in parallel between the 12V power supply and the motor controllers. The Raspberry Pi, the servo hat and all the electronic connected to the servo hat are running with 5 volts through the Raspberry power supply. 
 
-You can find a complete description of the electronic setup in the following figure.  
+You can find a complete description of the electronic setup in the following figure:  
  
 
 
