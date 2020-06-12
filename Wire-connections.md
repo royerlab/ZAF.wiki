@@ -1,4 +1,4 @@
-### ZAF is solderless wire connector!
+### ZAF is solderless!
 
 The first version of ZAF is 100% solderless. We used splice connectors, either [T-type](https://www.amazon.com/Quick-Splice-Wire-Connectors-Self-Stripping/dp/B07RTQ79HJ/ref=sr_1_10?keywords=terminal+block+T2&qid=1573673760&sr=8-10) or [I-type ](https://www.amazon.com/Quick-Splice-Wire-Connectors-Self-Stripping/dp/B07RTP2FG5/ref=sr_1_10?keywords=terminal%2Bblock%2BT2&qid=1573673760&sr=8-10&th=1).
 These connectors are relatively cheap, and safe, and very easy to use! However, if you prefer you can use soldering to connect all your wire and devices. Importantly, you should aim for a clean setup with well connected cables and no loose wires. To further secure the connections, you can use 'elecrical insulating tape' to further secure the connections.  _MERLIN: please add a reference for some black electrician's tape here_  
