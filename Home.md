@@ -2,7 +2,7 @@
 
 ZAF stands for 'Zebrafish Automatic Feeding', it is an easy to build robot that can automate fish feeding at your fish facility -- with minimal supervision. ZAF is an open access project with both hardware designs and software designs openly provided. We give all instructions for building ZAF leveraging only commercially available parts. 
 
-**Merlin: before mentioning problems, please list the advantages of ZAF and why it is cool here.**
+_Merlin: before mentioning problems, please list the advantages of ZAF and why it is cool here._
 
 ZAF comes in two version: first, there is ZAF-easy which is very easy to build, but has some limitations (see below), ZAF-next addresses most shortcoming of ZAF-easy, has a more advanced design, but is also harder to build. We give instructions for both versions because we believe that different fish facilities sans users have different scales and needs.     
 
