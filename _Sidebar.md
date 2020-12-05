@@ -27,20 +27,20 @@
 ### ZAF+
 ***
 
-* [ZAFnext - Hardware ](https://github.com/royerlab/ZAF/wiki/ZAFnext---Hardware)       
+* [ZAF+ - Hardware ](https://github.com/royerlab/ZAF/wiki/ZAF+---Hardware)       
      * [Frame ](https://github.com/royerlab/ZAF/wiki/ZAFnext-Frame)  
-     * [Food container Servo ](https://github.com/royerlab/ZAF/wiki/ZAFnext-Servo-and-food-container)
+     * [Food container Servo ](https://github.com/royerlab/ZAF/wiki/ZAF+-Servo-and-food-container)
      * [Pumps & Valve ](https://github.com/royerlab/ZAF/wiki/Pumps---Valve)
-     * [Safety ](https://github.com/royerlab/ZAF/wiki/ZAFnext-Safety-pump-and-sensor)
-     * [Tubing ](https://github.com/royerlab/ZAF/wiki/ZAFnext-Tubing)
+     * [Safety ](https://github.com/royerlab/ZAF/wiki/ZAF+-Safety-pump-and-sensor)
+     * [Tubing ](https://github.com/royerlab/ZAF/wiki/ZAF+-Tubing)
 
-* [ZAFnext - Electronics ](https://github.com/royerlab/ZAF/wiki/ZAFnext-Electronics)
+* [ZAF+ - Electronics ](https://github.com/royerlab/ZAF/wiki/ZAF+-Electronics)
     * ?
     * ?
     * ?
     * ?
 
-* [ZAFnext - Software ](https://github.com/royerlab/ZAF/wiki/ZAFnext-Software)
-    * [Installation ](https://github.com/royerlab/ZAF/wiki/ZAFnext-Installation)
-    * [How to use ](https://github.com/royerlab/ZAF/wiki/ZAFnext-How-to-use)
-    * [ZAF calibration ](https://github.com/royerlab/ZAF/wiki/ZAFnext-User-Interface-Manual)
+* [ZAF+ - Software ](https://github.com/royerlab/ZAF/wiki/ZAF+-Software)
+    * [Installation ](https://github.com/royerlab/ZAF/wiki/ZAF+-Installation)
+    * [How to use ](https://github.com/royerlab/ZAF/wiki/ZAF+-How-to-use)
+    * [ZAF calibration ](https://github.com/royerlab/ZAF/wiki/ZAF+-User-Interface-Manual)
