@@ -24,7 +24,7 @@
 
 
 
-### ZAF Next
+### ZAF+
 ***
 
 * [ZAFnext - Hardware ](https://github.com/royerlab/ZAF/wiki/ZAFnext---Hardware)       
