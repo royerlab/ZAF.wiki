@@ -27,7 +27,7 @@
 ### ZAF+
 ***
 
-* [ZAF+ - Hardware ](https://github.com/royerlab/ZAF/wiki/ZAF-----Hardware)       
+* [ZAF+ - Hardware ](https://github.com/royerlab/ZAF/wiki/ZAF--Hardware)       
      * [Frame ](https://github.com/royerlab/ZAF/wiki/ZAFnext-Frame)  
      * [Food container Servo ](https://github.com/royerlab/ZAF/wiki/ZAF+-Servo-and-food-container)
      * [Pumps & Valve ](https://github.com/royerlab/ZAF/wiki/Pumps---Valve)
