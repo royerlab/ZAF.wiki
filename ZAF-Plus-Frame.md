@@ -11,4 +11,4 @@ ZAF+ frame is divided in individual components, they can be later on attached to
 There is many different way of using the Makerbeam for your ZAF+ but the design must integrate the four modules described previously. Same principals as for [ZAF](https://github.com/royerlab/ZAF/wiki/Frame), the structure must be solid and integrate in its original design the location of the differents pieces (valves, pumps, water manifold...). ZAF frame page gives some exemple of structure reinforcement with steel bracket and conception of electronics support using Makerbeam accessories.
 To optimise the space and the ergonomy of ZAF+ we directly drill hole in the 20mm Makerbeam with an electric drill. We used the drilled holes to fixed the valves and the manifold on the Makerbeam 200mm and to attached tightly the pumps on the structure. 
 
-https://user-images.githubusercontent.com/45827938/102424306-bac97380-3fbf-11eb-8125-d246009fffff.png
+![](https://user-images.githubusercontent.com/45827938/102424306-bac97380-3fbf-11eb-8125-d246009fffff.png)
