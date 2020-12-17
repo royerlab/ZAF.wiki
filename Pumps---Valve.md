@@ -1,0 +1,3 @@
+### Complications are coming...
+
+To control the amount of food per tanks we are "simply" controlling the distribution of food using valves. Upstream each tanks a valve is connected, to control the tubing opening. So we can using the software open the valve that will correspond to one specific tank during the food distribution and therefore control feeding. 
