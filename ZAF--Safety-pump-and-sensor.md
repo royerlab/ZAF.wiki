@@ -1,0 +1,1 @@
+We used a similar approach for ZAF+ and ZAF for the safety of around the food preparation area, with i. a safety container and ii. a security pump. You can follow the assembly procedure[here](https://github.com/royerlab/ZAF/wiki/Safety-pump-and-sensor). 
