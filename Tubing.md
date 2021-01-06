@@ -1,4 +1,4 @@
-### Ready to gives intestines to your ZAF?
+### Ready to gives pipes to your ZAF?
 
 Tubing is an essential element of ZAF because that's how the food gets delivered to the tanks. Therefore, you must be very careful to assemble the tubing carefully to make sure that the different elements, tubes, splitters, connectors are well bound together. Here we provide general considerations and advices on how to set up the tubing for your own ZAF, and give detailed instructions on how to build the tubing splitter panel. 
 
