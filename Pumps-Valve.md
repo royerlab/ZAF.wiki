@@ -7,6 +7,6 @@ In the version of ZAF+ presented here we can provide food to up to 30 tanks, for
 
 ![](https://user-images.githubusercontent.com/45827938/104784689-ad79e300-573d-11eb-9f38-7eb312059af9.png)
 * Top Panel is a schematic representation of the pumps and valves assembly in the food preparation and valves and tubing [frames.](https://github.com/royerlab/ZAF/wiki/ZAF-Plus-Frame)
-* A&B Mounting of the two pumps on the frame
-* C Vavles mounted in series of 5 on raws
-* D Fixation of an individual valve on the makerbeam 200mm
+* A&B. Mounting of the two pumps on the frame
+* C. Vavles mounted in series of 5 on raws
+* D. Fixation of an individual valve on the makerbeam 200mm
