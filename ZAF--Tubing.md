@@ -4,4 +4,4 @@ The tubing is essential in ZAF+, like in ZAF, but act with a different function.
 
 The outside diameter of the pump tubing ([3/8" from McMaster 5233k65](https://www.mcmaster.com/catalog/126/149/)) and the valves tubing ([1/4" McMaster, 5233K52](https://www.mcmaster.com/catalog/126/149/)) is different so we used some push to connect straight reducer ([McMaster, 5779K355](https://www.mcmaster.com/catalog/126/229/). In the ZAF+ described here we used 3 manifolds ([McMaster, 52045K216](https://www.mcmaster.com/52045K216/), to circulate the water to up to 30 tanks using only one distributing pump. The first Manifolds are connected using t-shape push to connect adaptor ([McMaster, 51055K27](https://www.mcmaster.com/51055K27/) and the last one with a right angle push to connect adapter ([McMaster, 51055K195](https://www.mcmaster.com/51055K195/).
 
-https://user-images.githubusercontent.com/45827938/105286911-0a293380-5b6c-11eb-9ce2-6162ae229190.png
+![](https://user-images.githubusercontent.com/45827938/105286911-0a293380-5b6c-11eb-9ce2-6162ae229190.png)
