@@ -1,0 +1,5 @@
+### Electrical safety 
+
+To avoid any water splash in the electronic device that can induce malfunction and/or electric hazard, all the core electronic components are placed into a water proof safety case. In ZAF+ all the electronics, expect the Raspberry Pi and the screen, are in the safety case. To ensure safe and easy connections with the external components (i.e vavles, pumps etc...), we connected the main electronic components with electrical screw-terminal outside of the box. For exemple, all the downstream connections from the 16 Module Relay are connected to the valves through 8 [screw-terminal ](https://www.amazon.com/15pcs-Sets-Terminal-Block-Pre-Insulated/dp/B07CLX1VW5/ref=sr_1_17?keywords=arduino%252Bjumper%252Bstrip&qid=1573673431&sr=8-17&th=1)located outside of the box and attached to ZAF+ frame in the [valve and tubing compartment](https://github.com/royerlab/ZAF/wiki/ZAF-Plus-Frame). Similarly the motor drivers are in the box and connected to a screw-terminal, allowing an easy connections of the pumps without opening box. 
+
+### ZAF Plus electronics is a lot of serial connections...
