@@ -2,9 +2,9 @@
 
 At this point you should have managed to build ZAF's frame and main hardware components. Let's now give a nervous system to our feeding robot. 
 The electronic core of the design is based on:
-* A Raspberry Pi a credit card size computer.
-* A Servo Hat board to drive [PWM](https://en.wikipedia.org/wiki/Pulse-width_modulation) outputs like the pumps and valve. 
-* Motor drivers to control or DC motors (pumps and valve).
+* A Raspberry [Pi 3 B+](https://www.amazon.com/CanaKit-Raspberry-Premium-Clear-Supply/dp/B07BC7BMHY/ref=sr_1_fkmr0_2?keywords=raspberry+pi+wifiaspberry+pi+kit&qid=1558744967&s=gateway&sr=8-2-fkmr0) a credit card size computer.
+* A [Servo Hat Board ](https://www.amazon.com/Waveshare-Servo-Driver-Raspberry-Resolution/dp/B07GYFTKZD/ref=sr_1_8?crid=3R3V751IKOLZ3&keywords=servo+hat+raspberry+pi&qid=1572908937&sprefix=servo+hat+ra%252Caps%252C202&sr=8-8) to drive [PWM](https://en.wikipedia.org/wiki/Pulse-width_modulation) outputs like the pumps and valve. 
+* [Motor Controller](https://www.amazon.com/Qunqi-2Packs-Controller-Stepper-Arduino/dp/B01M29YK5U/ref=sr_1_10?crid=1GJ9C2BSPIKLE&keywords=arduino+motor+shield&qid=1555286935&s=gateway&sprefix=arduino+motor%252Caps%252C190&sr=8-10) to control the DC motors (pumps and valve).
 
 We will describe in this section how to connect together the different components in order to control ZAF with the software we developed (described in the last section).
 
