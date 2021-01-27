@@ -35,7 +35,7 @@
      * [Tubing](https://github.com/royerlab/ZAF/wiki/ZAF-Plus-Tubing)
 
 * [ZAF+ - Electronics ](https://github.com/royerlab/ZAF/wiki/ZAF-Plus-Electronics)
-    * ?
+    * [Safety and connectivity](https://github.com/royerlab/ZAF/wiki/ZAF-Plus-Safety-and-connectivity/_edit)
     * ?
     * ?
     * ?
