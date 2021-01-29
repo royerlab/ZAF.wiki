@@ -13,7 +13,4 @@ In the [main diagram ](https://github.com/royerlab/ZAF/wiki/Electronics) you can
 * One motor driver for the solenoid valve and the water-in pump 
 * One motor driver to water out 1 and water out 2 pumps (the pump distributing the mix of food and water to the tanks)
 
-__MERLIN: the following sentence is incomprehesnible :-) __
-These indication but it can to maximise the next connection. 
-
 **Keep in mind ZAF is extendable, extra motor drivers can be added to have additional pumps** 
