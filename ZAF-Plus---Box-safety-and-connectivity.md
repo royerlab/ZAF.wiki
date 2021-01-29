@@ -14,3 +14,4 @@ Zoom in view on the 16 module relay and the solder breadboard.
 ![](https://user-images.githubusercontent.com/45827938/106332014-c5bc2880-623a-11eb-9889-e40a694012b1.jpg)
 View of the top panel of the box.
 ![](https://user-images.githubusercontent.com/45827938/106332152-13d12c00-623b-11eb-878b-8cedae753f56.jpg)
+View of the valves screw terminal.
