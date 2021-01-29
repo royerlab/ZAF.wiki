@@ -1,4 +1,4 @@
-### Motor Drivers the optimal pumps and valved controller 
+### Motor Drivers the optimal pump controller 
 
 The motor drivers uses a standard H-bridges to control the voltage polarity at its output connectors. The servo hat controls the motors drivers via 5V TTL lines and can modulate these using Pulse Width Modulation (PWM). For our purpose, this gives us the possibility to control our pumps and valves voltage precisely. 
 
