@@ -4,7 +4,7 @@ To avoid any water splash on the electronics that can induce malfunction and/or 
 
 ### ZAF Plus is a lot of serial connections and wire organisations...
 
-As described in the main electronics [figure](https://github.com/royerlab/ZAF/wiki/ZAF-Plus-Electronics)diagram there is a lot of wiring in ZAF+, mainly to connect the 16 module relays to the valve through the screw terminal, therefore wiring organisation is essential. For exemple, we recommend you to use a [solder breadboard](https://www.sparkfun.com/products/12699) to connect and organising the connection from the 16 module relays to the valves terminal. 
+As described in the main electronics [figure ](https://github.com/royerlab/ZAF/wiki/ZAF-Plus-Electronics)diagram there is a lot of wiring in ZAF+, mainly to connect the 16 module relays to the valve through the screw terminal, therefore wiring organisation is essential. For exemple, we recommend you to use a [solder breadboard](https://www.sparkfun.com/products/12699) to connect and organising the connection from the 16 module relays to the valves terminal. 
 ![](https://user-images.githubusercontent.com/45827938/106206415-e326bf00-6174-11eb-8a02-83aefccc69a8.png)
 Picture showing the organisation of the electronic box ans its different component. 
 
