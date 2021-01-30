@@ -37,7 +37,7 @@
 * [ZAF+ - Electronics ](https://github.com/royerlab/ZAF/wiki/ZAF-Plus-Electronics)
     * [Safety and connectivity](https://github.com/royerlab/ZAF/wiki/ZAF-Plus---Box-safety-and-connectivity)
     * [Mega Arduino ](https://github.com/royerlab/ZAF/wiki/ZAF-Plus-Mega-Arduino)
-    * [Motor controller](https://github.com/royerlab/ZAF/wiki/ZAF-Plus-Motor-driver)
+    * [Motor drivers](https://github.com/royerlab/ZAF/wiki/ZAF-Plus-Motor-driver)
     * 
 
 * [ZAF+ - Software ](https://github.com/royerlab/ZAF/wiki/ZAF+-Software)
