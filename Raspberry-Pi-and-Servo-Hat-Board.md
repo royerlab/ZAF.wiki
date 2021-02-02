@@ -2,7 +2,7 @@
 
 For ZAF you need to use a Raspberry Pi 3 B+. We used a [kit](https://www.amazon.com/CanaKit-Raspberry-Premium-Clear-Supply/dp/B07BC7BMHY/ref=sr_1_fkmr0_2?keywords=raspberry+pi+wifiaspberry+pi+kit&qid=1558744967&s=gateway&sr=8-2-fkmr0) to get most parts needed to operate the Raspberry Pi -- including the case. To attach the Raspberry to ZAF's frame we use  [velcro ](https://www.uline.com/Product/Detail/S-5751/Velcro-Brand-Tape/Velcro-Brand-Combo-Industrial-Strips-Pack-2-x-15-Black) as described in the [tubing section ](https://github.com/royerlab/ZAF/wiki/Tubing). To setup your Raspberry Pi please go [here ](https://www.raspberrypi.org/help/quick-start-guide/2/). 
 
-Then we need to connect Raspberry Pi and the [servo hat board ](https://www.adafruit.com/product/2327). This board is called a 'hat' because it is attached on top of the Raspberry Pi, and communicates with the Raspberry Pi through the GPIO connectors (see [here](https://www.raspberrypi.org/blog/introducing-raspberry-pi-hats/) for a detailed explanation). 
+Then we need to connect Raspberry Pi and the [servo hat board ](https://www.adafruit.com/product/2327). This board is called a 'hat' because it is attached on top of the Raspberry Pi, and communicates with the Raspberry Pi through the GPIO connectors ([here](https://www.raspberrypi.org/blog/introducing-raspberry-pi-hats/) for a detailed explanation). 
  
 ### Servo Hat connection.
 
