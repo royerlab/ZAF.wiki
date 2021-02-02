@@ -20,6 +20,6 @@ The manuals for ZAF-easy and ZAF-next are divided in three main part
 * ZAF control software
 
 ## ZAF
-![](https://user-images.githubusercontent.com/45827938/82408747-2004b880-9a21-11ea-914c-9518e047c057.png)
+![](https://user-images.githubusercontent.com/45827938/106675472-003f0180-656a-11eb-8f33-64e47b6161c9.jpg)
 ## ZAF+
-![](https://user-images.githubusercontent.com/45827938/106670374-cff36500-6561-11eb-8707-c95cde780138.jpg)
+![](https://user-images.githubusercontent.com/45827938/106675479-0339f200-656a-11eb-90d8-fe51ac9a7146.jpg)
