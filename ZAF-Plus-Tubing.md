@@ -1,4 +1,4 @@
-### Manifolding the tubes behind the pump
+### Pumps, manifolds and valves connections 
 
 The tubing is essential in ZAF+, like in ZAF, but act with a different function. In ZAF+ the totality of the food liquid mix is distributed to one tank. In order to to connect the pump to multiple valves (30 exactly) we used a system of manifold devices that will split the water flow into several tubes. _Therefore the food is distributed to one tank by opening the valve downstream of the pump and upstream this specific tank._
 
