@@ -1,6 +1,6 @@
 ### Become a soldering master 
 
-The electronics is probably the most technical part os ZAF+ construction. There is nothing super complex but a lot of serial solders to connect the different electrical components and therefore good planification ahead. 
+The electronics is probably the most technical part of ZAF+ construction. There is nothing super complex but a lot of serial solders to connect the different electrical components and therefore good planification ahead. 
 The electronic is composed of four different components: 
 * A Raspberry [Pi 3 B+](https://www.amazon.com/CanaKit-Raspberry-Premium-Clear-Supply/dp/B07BC7BMHY/ref=sr_1_fkmr0_2?keywords=raspberry+pi+wifiaspberry+pi+kit&qid=1558744967&s=gateway&sr=8-2-fkmr0) to run the software and control the electronics.
 * Two Mega [Arduino 2560 R3](https://www.sparkfun.com/products/11061). Arduino are microcontrollers controlling digital devices. 
