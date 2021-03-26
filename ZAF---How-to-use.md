@@ -11,7 +11,7 @@ fishfeed last50
 fishfeed run
 ```
 
-## GUI for ZAF
+## GUI for ZAF+
 ```bash
 # To start GUI
 python -m fishfeed.gui.gui
