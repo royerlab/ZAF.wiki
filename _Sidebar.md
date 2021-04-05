@@ -40,7 +40,7 @@
     * [Motor drivers](https://github.com/royerlab/ZAF/wiki/ZAF-Plus-Motor-driver)
     * [16 Module Relays](https://github.com/royerlab/ZAF/wiki/ZAF-Plus-16-module-relays)
 
-* [ZAF+ - Software ](https://github.com/royerlab/ZAF/wiki/ZAF+-Software)
+* [ZAF+ - Software ](https://github.com/royerlab/ZAF/wiki/ZAF---Software)
     * [Installation ](https://github.com/royerlab/ZAF/wiki/ZAF+-Installation)
     * [How to use ](https://github.com/royerlab/ZAF/wiki/ZAF---How-to-use)
     * [User Interface Manual ](https://github.com/royerlab/ZAF/wiki/ZAF+-User-Interface-Manual)
