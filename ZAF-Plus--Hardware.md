@@ -1,9 +1,9 @@
-### It is time to build your the complete automatic solution for fish feeding
+### It is time to build the complete automatic solution for fish feeding
 
-ZAF+ can be considered as an extension of ZAF. The two devices are sharing many similarities but ZAF+ is an evolved version of ZAF to allow a precise food distribution based on the opening of valve upstream each tanks. ZAF+ is more complicated device to build but we kept ZAF philosophy, it is build with commercially available parts using common tools.
+ZAF+ is considered as an extension of ZAF. The two devices share many similarities but ZAF+ is an evolved version of ZAF that allows for precise food distribution based on additional values placed upstream of each tank. While ZAF+ is more complicated to build, we have kept the original ZAF principle: to build with commercially-available parts and common tools.
 
-We described the construction of a ZAF+ for feeding up to 30 tanks, based on what we though to be an average number of tanks in stand alone zebrafish rack and a straightforward hardware/electronics manual to detailed.
-We are offering a general framework to build ZAF+, everything can be adapted to the user needs and or fish rack specs. The number of valves can be adjusted to provide food to a larger number of tanks, the frame can be optimised to the fish facility layout... 
+Here we describe the construction of ZAF+ for feeding up to 30 tanks, based on what we thought to be an average number of tanks in stand-alone zebrafish rack. We provide herein a straightforward hardware/electronics manual and general framework to build ZAF+. ZAF+  is modular and can be adapted to the user’s needs and/or fish rack specs. Additionally, the number of valves can be adjusted to provide food to a larger number of tanks, the frame can be optimised to the fish facility layout, etc... The customisation possibilities are numerous!
+
 
  
 ## Picture of the ZAF+ built for the wiki
