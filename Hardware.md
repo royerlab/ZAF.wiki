@@ -1,4 +1,4 @@
-### Build your automatic feeder structure 
+### Build your automatic feeder 
 
 As already mentioned, ZAF is designed to be built with only commercially-available parts. Additionally, ZAF doesn't require 3D printing, machining, difficult adjustments, or the operation of heavy machinery. Most of the tools we will use are commonly found in an academic lab.
 
