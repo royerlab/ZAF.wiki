@@ -1,4 +1,4 @@
-### Time to prepare the kitchen area
+### Time to prepare the 'kitchen area'
 
 To mix the the food and the water we adapted a plastic 200 ml lab flask by drilling three holes on the top and added a funnel. The purpose is to insert the tubes connected to the pump: one for the tube coming from the mixing pump, and two connected to the pumps delivering the food to the tanks. Holes were drilled using a Dremel 3000. 
 
