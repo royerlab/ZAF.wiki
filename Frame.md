@@ -1,6 +1,6 @@
 ### Let's have fun with Makerbeam!
 
-To build our frame we used the [Makerbeam starter kit](https://www.makerbeam.com/makerbeam-makerbeam-starter-kit-black-premium.html). We provide detailed descriptions to assemble the ZAF frame, but you can easily adjust the sizing depending the number of pumps you need for you aquatic facility/rack.
+To build our frame we used the [Makerbeam starter kit](https://www.makerbeam.com/makerbeam-makerbeam-starter-kit-black-premium.html). We provide detailed descriptions to assemble the ZAF frame, but you can easily adjust the sizing depending the number of pumps you need for your aquatic rack or facility.
 
 Here are some basics, the frame must contain:
 * i. An area for the electronics where the Raspberry Pi, the motor driver and the screen can be supported.
