@@ -2,7 +2,7 @@
 
 The pumps are the key elements to distribute the food and water mixture to the tanks. We decided to use [micro gear pumps](https://www.robotgeek.com/large-liquid-pump), that are self-priming, safe for food, and can move up to 2 liters per minute. We added a [solenoid valve](https://www.amazon.com/DIGITEN-Solenoid-Connect-normally-Closed/dp/B016MP1HX0/ref=sr_1_1?keywords=arduino+valve&qid=1573606841&sr=8-1&th=1) downstream of the "water in" pump to avoid water flow from the reservoir tank back into the ZAF device. 
 
-ZAF is designed to be modular, and therefore the number of pumps can be modified. In our original design, presented here, we have two pumps, and each pump can deliver food to 8 tanks. So just by adding pumps the user can scale up ZAF for more tanks. In this section, we will describe how to position the pumps and the valves in ZAF. Please refer to the following schema for where to place them attach with nylon [cables ties](https://www.mcmaster.com/cable-ties/cable-ties-and-mounts/cable-tie-assortments-6/). 
+ZAF is designed to be modular, and therefore the number of pumps can be modified. In our original design, presented here, we have two pumps, and each pump can deliver food to 8 tanks. So just by adding pumps the user can scale up ZAF for more tanks. In this section, we will describe how to position the pumps and the valves in ZAF. Please refer to the following schema for where to place them and attach with nylon [cables ties](https://www.mcmaster.com/cable-ties/cable-ties-and-mounts/cable-tie-assortments-6/). 
 
 In the presented system we have one valve and four pumps: 
 * Pump food 1 & Pump food 2 --> Two pump for the water and food distribution to the fish tanks (feeding up to 16 tanks).
