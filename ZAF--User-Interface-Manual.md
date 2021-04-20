@@ -1,1 +1,1 @@
-[Screenshots and step by step guide for setup]
+[Screenshots and step by step guide for configuration]
