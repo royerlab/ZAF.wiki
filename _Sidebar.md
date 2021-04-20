@@ -38,7 +38,7 @@
     * [Safety and connectivity](https://github.com/royerlab/ZAF/wiki/ZAF-Plus---Box-safety-and-connectivity)
     * [Arduino Mega](https://github.com/royerlab/ZAF/wiki/ZAF-Plus-Arduino-Mega)
     * [Motor drivers](https://github.com/royerlab/ZAF/wiki/ZAF-Plus-Motor-driver)
-    * [16 Relay Module](https://github.com/royerlab/ZAF/wiki/ZAF-Plus-16-module-relays)
+    * [16 Relay Module](https://github.com/royerlab/ZAF/wiki/ZAF-Plus-16-relay-module)
     * [Raspberry Pi & Screen](https://github.com/royerlab/ZAF/wiki/ZAF-Plus-Raspberry-Pi-&-Screen)
 
 * [ZAF+ - Software ](https://github.com/royerlab/ZAF/wiki/ZAF---Software)
