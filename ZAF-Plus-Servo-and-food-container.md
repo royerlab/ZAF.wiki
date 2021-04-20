@@ -1,4 +1,4 @@
-To build the ZAF+ "food kitchen" with a servo and a food preparation container you can copy what we have done for ZAF [here](https://github.com/royerlab/ZAF/wiki/Servo-and--Food-container), or you can use a bigger flask. We decided to use a larger container for ZAF+ because we use more water.
+The "kitchen" for ZAF+ is built similarly as for ZAF [here](https://github.com/royerlab/ZAF/wiki/Servo-and--Food-container): it consists in a servo and a food preparation container. We recommend to use a bigger flat-bottomed flask for water and food mixing. We decided to use a larger container for ZAF+ because we use more water.
 
 We used a servo motor to rotate the food container and distribute a certain amount of dry food pellets to each tank. The system used for ZAF+ is the same described for the ZAF [here](https://github.com/royerlab/ZAF/wiki/Servo-and--Food-container). Note - we also tested the system with fresh Artemia nauplii and it works well. If your fish diet includes _Artemia_ nauplii, you can use ZAF+ for the food delivery, but you will have to prepare the food daily. For operation with less supervision we recommend using ZAF with dry food.
 
