@@ -1,4 +1,4 @@
-### Mega Arduino the perfect microcontroller
+### Arduino Mega the perfect microcontroller
 
 The Mega Arduino is a microcontroller designed for projects that require many input and output lines. It very easy to use: simply connect it to the Raspberry Pi through a USB cable. You can mount two Mega Arduino microcontrollers in parallel to power the numerous relay connections in the ZAF+ design.
 
