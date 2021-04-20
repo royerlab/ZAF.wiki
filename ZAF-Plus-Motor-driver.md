@@ -1,4 +1,4 @@
-### Motor driver 
+### Motor drivers 
 
 For a detailed explanation of the connections, please refer to the original [ZAF page](https://github.com/royerlab/ZAF/wiki/ZAF-Plus---Box-safety-and-connectivity).
 
