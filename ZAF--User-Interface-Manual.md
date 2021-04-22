@@ -1,5 +1,4 @@
-[Screenshots and step by step guide for configuration]
-The user inter face of ZAF+ consists of three types of tab, **Dashboard**, **Log** and **Program**. <br/>
+Using ZAF+ is very simple. There are only three types of tabs in this program: **Dashboard**, **Log** and **Program**. <br/>
 Dashboard displays the overview of the entire program. 
 ![IMG_1917](https://user-images.githubusercontent.com/18733988/115795884-9e7e7e80-a385-11eb-8eef-43fcf548fd6c.jpg)
 On the left half, **Control Panel**, there are two buttons, **Add program** and **Exit ZAF**.<br/>
