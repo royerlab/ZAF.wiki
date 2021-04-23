@@ -14,7 +14,4 @@ cd Dev/prod/
 # Get ZAF+ software
 git clone https://github.com/royerlab/zaf.git
 cd zaf
-
-# Start the ZAF+ GUI
-python3 -m python.gui.gui
 ```
