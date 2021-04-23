@@ -44,4 +44,3 @@
 * [ZAF+ - Software ](https://github.com/royerlab/ZAF/wiki/ZAF---Software)
     * [Installation ](https://github.com/royerlab/ZAF/wiki/ZAF+-Installation)
     * [How to use ](https://github.com/royerlab/ZAF/wiki/ZAF---How-to-use)
-    * [User Interface Manual ](https://github.com/royerlab/ZAF/wiki/ZAF+-User-Interface-Manual)
