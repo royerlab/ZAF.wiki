@@ -1,4 +1,10 @@
 ## How to use?
+
+### Start GUI
+```bash
+python3 -m python.gui.gui
+```
+
 Using ZAF+ is very simple. There are only three types of tabs in this program: **Dashboard**, **Log** and **Program**. <br/>
 Dashboard displays the overview of the entire program. 
 ![IMG_1917](https://user-images.githubusercontent.com/18733988/115795884-9e7e7e80-a385-11eb-8eef-43fcf548fd6c.jpg)
