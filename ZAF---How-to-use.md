@@ -9,7 +9,9 @@ python3 -m python.gui.gui
 
 Using ZAF+ is very simple. There are only three types of tabs in this program: **Dashboard**, **Log** and **Program**. <br/>
 Dashboard displays the overview of the entire program. 
-![IMG_1917](https://user-images.githubusercontent.com/18733988/115795884-9e7e7e80-a385-11eb-8eef-43fcf548fd6c.jpg)
+
+![zaf_dashboard_ss](https://user-images.githubusercontent.com/15677695/115940286-c4735400-a455-11eb-921e-84406734edd1.png)
+
 On the left half, **Control Panel**, there are two buttons, **Add program** and **Exit ZAF**.<br/>
 You can add a new feeding/cleaning program by pressing **Add program**.<br/>
 To exit ZAF+, press **Exit ZAF**.
@@ -17,10 +19,13 @@ To exit ZAF+, press **Exit ZAF**.
 On the right half, **Programs**, you can instantly activate or deactivate each program by checking or unchecking the boxes.
 
 The **Log** tab displays all program logs. You can find the record of how and when your programs were executed. You can also find if any error has occurred.
-![IMG_1918](https://user-images.githubusercontent.com/18733988/115795887-9fafab80-a385-11eb-883a-793fcb5208a7.jpg)
+
+![zaf_log_ss](https://user-images.githubusercontent.com/15677695/115940289-c5a48100-a455-11eb-8591-65a4b8904c33.png)
 
 The **Program** tab is where you set all the detailed conditions for feeding and washing.
-![IMG_1919](https://user-images.githubusercontent.com/18733988/115795888-a0484200-a385-11eb-8cb3-ebcb25a8fbb1.jpg)
+
+![zaf_program_ss](https://user-images.githubusercontent.com/15677695/115940290-c63d1780-a455-11eb-9315-777314ef3fd1.png)
+
 On the upper left, there are four execute buttons.<br/>
 **Run**: Run the program.<br/>
 **Reset**: Reset the program to the default state.<br/>
