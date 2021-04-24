@@ -1,6 +1,8 @@
 ## How to use?
 
 ### Start GUI
+After changing the ZAF clone directory in your terminal, you can start GUI with:
+
 ```bash
 python3 -m python.gui.gui
 ```
