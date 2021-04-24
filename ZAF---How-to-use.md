@@ -42,3 +42,9 @@ In **Select time**, you can set the time to run the current program.
 
 In **Food Quantity** on the right side, you can set which tank to feed/wash by checking the boxes and select the amount of food to feed by selecting one of the number from 1 to 4. The higher the number the more food.
 
+### Persistent Feeding and Washing Programs
+
+ZAF+ GUI saves a small JSON file for each created program and sets the corresponding crontab task to be able to run all the programs no matter GUI is running or not at the scheduled time.
+
+Saved JSON files can be found in the `prod/zaf_data` folder.
+
