@@ -4,5 +4,7 @@ The Relays are control 12V lines that are controlled by 5V digital pins from the
 
 In the following picture and schema, you can see how to connect and organise the wiring of the 16 module relays.
 
-![](https://user-images.githubusercontent.com/45827938/106340398-8697d280-624e-11eb-95ca-3190b430cfc5.png)
-![](https://user-images.githubusercontent.com/45827938/106340403-8bf51d00-624e-11eb-80e3-96306d29396a.png)
+![](https://user-images.githubusercontent.com/1870994/116169804-65624900-a6ba-11eb-99a3-ac3139b18ea2.png)
+
+![](https://user-images.githubusercontent.com/1870994/116169851-757a2880-a6ba-11eb-8401-7b7a46136c91.png)
+
