@@ -5,4 +5,4 @@ The Mega Arduino is a micro-controller designed for projects that require many i
 You can find the connections detailed in the following diagram.
 
 
-![](https://user-images.githubusercontent.com/45827938/106338236-23a33d00-6248-11eb-8c76-f72443ff3ec6.png)  
+![](https://user-images.githubusercontent.com/1870994/116169268-37303980-a6b9-11eb-93d2-e42d08b0e9b5.png)
