@@ -8,3 +8,4 @@ We have developed software pieces for both the Raspberry Pi and the mega Arduino
 
 - [Installation](https://github.com/royerlab/ZAF/wiki/ZAF+-Installation)
 - [How to use](https://github.com/royerlab/ZAF/wiki/ZAF---How-to-use)
+
