@@ -1,5 +1,11 @@
 ## How to install?
 
+#### Installation on Arduino
+
+The main sketch (controlbox) must be uploaded to both arduino megas. Nothing else needs to be done.
+
+#### Installation on Raspberry Pi
+
 ZAF+ code is written and tested on only Raspbian Buster >=10.
 
 ```bash
