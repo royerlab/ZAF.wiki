@@ -12,9 +12,10 @@ The [main sketch](https://github.com/royerlab/ZAF/tree/master/arduino/controlbox
 
 ZAF+ code is written and tested on only Raspbian Buster >=10.
 
+- First, we recommend you first have a look at the official [documentation](https://www.raspberrypi.org/documentation/).
 - To get started first download the Raspbian OS and burn it in your microSD card. We recommend doing this with the help of [Raspberry Pi Imager](https://www.raspberrypi.org/software/) which makes this process painless.
 
-- Then you need to get command line access to your Raspberry Pi. You can [connect it to network and ssh into it](https://www.raspberrypi.org/documentation/remote-access/ssh/) or you can connect a monitor and keyboard to your Raspberry Pi and [open the terminal](https://projects.raspberrypi.org/en/projects/raspberry-pi-using/8).
+- Then you need to get command line access to your Raspberry Pi. You can [connect](https://docs.dataplicity.com/docs/get-pi-connected-to-the-internet) it to a local network via ethernet or [wifi](https://raspberrypihq.com/how-to-connect-your-raspberry-pi-to-wifi/). Once connected to the network, you can access a remote terminal using the [ssh protocol](https://www.raspberrypi.org/documentation/remote-access/ssh/). A simpler approach consists in connecting a monitor and keyboard to your Raspberry Pi and [opening the terminal](https://projects.raspberrypi.org/en/projects/raspberry-pi-using/8).
 
 - After having access to Raspberry Pi terminal, follow the commands listed below one-by-one:
 
