@@ -2,8 +2,12 @@
 
 ## Supplementary informations 
 
-###  Merlin Lange, AhmetCan Solak, Shruthi Vijaykumar, Hirofumi Kobayashi,  Bin Yang & Loic A. Royer
+###  Merlin Lange, AhmetCan Solak, Shruthi Vijaykumar, Hirofumi Kobayashi,  Bin Yang & Loic A. Royer <sup>1</sup>
 
-Chan Zuckerberg Biohub, San Francisco, USA 
+
+<sup>**1**</sup> Chan Zuckerberg Biohub, San Francisco, USA 
+
+
+The latest version of this material can be found on the wiki https://github.com/royerlab/ZAF/wiki/Introduction
 
 <div style="page-break-after: always"></div>
