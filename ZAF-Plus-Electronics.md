@@ -2,6 +2,7 @@
 
 The electronics are probably the most technical part of ZAF+ construction. There is nothing overly complex, but it does require carefull planning and a lot of diligent soldering to connect the different electrical components. We therefore advice that you plan ahead. 
 The electronics are comprised of four different components: 
+
 * A Raspberry [Pi 3 B+](https://www.amazon.com/CanaKit-Raspberry-Premium-Clear-Supply/dp/B07BC7BMHY/ref=sr_1_fkmr0_2?keywords=raspberry+pi+wifiaspberry+pi+kit&qid=1558744967&s=gateway&sr=8-2-fkmr0) to run the software and control the electronics.
 * Two [Arduino Megas (Arduino 2560 R3)](https://www.sparkfun.com/products/11061) microcontrollers for the digital devices. 
 * Several [motor controllers](https://www.amazon.com/Qunqi-2Packs-Controller-Stepper-Arduino/dp/B01M29YK5U/ref=sr_1_10?crid=1GJ9C2BSPIKLE&keywords=arduino+motor+shield&qid=1555286935&s=gateway&sprefix=arduino+motor%252Caps%252C190&sr=8-10) to control the various pumps.
