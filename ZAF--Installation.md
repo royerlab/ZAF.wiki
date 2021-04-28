@@ -8,7 +8,7 @@ The main sketch (controlbox) must be uploaded to both arduino megas. Nothing els
 
 #### Installation on Raspberry Pi
 
-<img src="https://www.raspberrypi.org/app/uploads/2011/10/Raspi-PGB001.png" height="158">
+<a href="http://www.raspberrypi.org"><img src="https://www.raspberrypi.org/app/uploads/2011/10/Raspi-PGB001.png" height="158"></a>
 
 
 ZAF+ code is written and tested on only Raspbian Buster >=10.
