@@ -14,7 +14,7 @@ ZAF+ code is written and tested on only Raspbian Buster >=10.
 
 - To get started first download the Raspbian OS and burn it in your microSD card. We recommend doing this with the help of [Raspberry Pi Imager](https://www.raspberrypi.org/software/) which makes this process painless.
 
-- Then you need to get command line access to your Raspberry Pi. You can connect it to network and ssh into it or you can connect a monitor and keyboard to your Raspberry Pi and open the terminal.
+- Then you need to get command line access to your Raspberry Pi. You can [connect it to network and ssh into it](https://www.raspberrypi.org/documentation/remote-access/ssh/) or you can connect a monitor and keyboard to your Raspberry Pi and [open the terminal](https://projects.raspberrypi.org/en/projects/raspberry-pi-using/8).
 
 - After having access to Raspberry Pi terminal, follow the commands listed below one-by-one:
 
