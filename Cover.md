@@ -8,6 +8,6 @@
 <sup>**1**</sup> Chan Zuckerberg Biohub, San Francisco, USA 
 
 
-The latest version of this material can be found on the wiki https://github.com/royerlab/ZAF/wiki/Introduction
+The latest version of this material can be found on the wiki https://github.com/royerlab/ZAF/wiki
 
 <div style="page-break-after: always"></div>
