@@ -19,7 +19,6 @@
 * [ZAF - Software ](https://github.com/royerlab/ZAF/wiki/Software)
     * [Installation ](https://github.com/royerlab/ZAF/wiki/Installation)
     * [How to use ](https://github.com/royerlab/ZAF/wiki/How-to-use)
-    * [ZAF calibration ](https://github.com/royerlab/ZAF/wiki/ZAF-Calibration)
 
 
 ***
