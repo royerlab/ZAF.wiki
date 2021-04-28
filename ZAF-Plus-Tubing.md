@@ -7,3 +7,4 @@ The outside diameter of the _pump tubing_ ([3/8" from McMaster 5233k65](https://
 The following schematic diagram represents the tubing connections between the different ZAF+ components (e.g, pumps, valves, food preparation containers, fish tanks etc...).  
 
 ![](https://user-images.githubusercontent.com/45827938/105286911-0a293380-5b6c-11eb-9ce2-6162ae229190.png)
+
