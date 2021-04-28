@@ -1,6 +1,5 @@
 * [Home ](https://github.com/royerlab/ZAF/wiki)
 
-### ZAF
 ***
 
 * [ZAF - Hardware ](https://github.com/royerlab/ZAF/wiki/Hardware)       
@@ -23,8 +22,6 @@
     * [ZAF calibration ](https://github.com/royerlab/ZAF/wiki/ZAF-Calibration)
 
 
-
-### ZAF+
 ***
 
 * [ZAF+ - Hardware ](https://github.com/royerlab/ZAF/wiki/ZAF---Hardware)       
