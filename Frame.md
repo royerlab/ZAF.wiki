@@ -9,7 +9,7 @@ Here are some basics, the frame must contain:
 
 ![](https://user-images.githubusercontent.com/45827938/81755967-38983000-946f-11ea-8e0b-4daf41771a8d.png)
 
-The frame design is important because it will be the "body" of your feeder. The Makerbeam corner cubes must be at the corners of your frame. Additionally you must anticipate the placement of the Makerbeam spacer and the Makerbeam square headed bolts, to support the electronics (_i.e_ servo, motors drivers etc...) during the construction of your device structure.
+The frame design is important because it will be the "body" of your feeder. The Makerbeam corner cubes must be at the corners of your frame. Additionally you must anticipate the placement of the Makerbeam spacer and the Makerbeam square headed bolts, to support the electronics (_i.e_ servo, motors drivers, etc...) during the construction of your device structure.
 
 There are many ways to use the Makerbeam steel brackets to construct your ZAF. In the following figure we give you an example of how to use the steel brackets to fortify the structure and build a custom support frame for the electronics. Do not hesitate to you use them intensively to get a robust structure.  
 
