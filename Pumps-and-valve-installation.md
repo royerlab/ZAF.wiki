@@ -12,4 +12,5 @@ In the presented system we have one valve and four pumps:
 ![](https://user-images.githubusercontent.com/45827938/81872420-8d4eb000-952e-11ea-8b1e-ebe4aa750538.png)
 * A. Model of the micro gears pump used, with the in and out pipe.
 * B. View of the three top pumps attached with nylon cable tie. 
-* C. Bottom pump and valve.  
+* C. Bottom pump and valve.
+
