@@ -16,4 +16,4 @@ The manuals for ZAF and ZAF+ are divided into three main parts:
 * The electronics
 * ZAF control software
 
-The latest version of this material can be found on the [wiki](https://github.com/royerlab/ZAF/wiki/Hom)
+The latest version of this material can be found on the [wiki](https://github.com/royerlab/ZAF/wiki/Home)
