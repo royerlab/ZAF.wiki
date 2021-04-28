@@ -4,7 +4,7 @@
 
 <img src="https://www.arduino.cc/en/uploads/Trademark/ArduinoCommunityLogo.png" height="158">
 
-The main sketch (controlbox) must be uploaded to both arduino megas. Nothing else needs to be done.
+The [main sketch](https://github.com/royerlab/ZAF/tree/master/arduino/controlbox) (controlbox) must be uploaded to both arduino megas. Nothing else needs to be done. If you need help with loading the sketch on your Arduino [here](https://learn.adafruit.com/ladyadas-learn-arduino-lesson-number-1/upload-your-first-sketch) you can find a nice tutorial.
 
 #### Installation on Raspberry Pi
 
