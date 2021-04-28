@@ -26,3 +26,4 @@ View of the top panel of the box.
 
 ![](https://user-images.githubusercontent.com/45827938/106332152-13d12c00-623b-11eb-878b-8cedae753f56.jpg)
 View of the valves screw terminal.
+
