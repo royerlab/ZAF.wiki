@@ -14,3 +14,4 @@ In the [main diagram ](https://github.com/royerlab/ZAF/wiki/Electronics) you can
 * One motor driver to water out 1 and water out 2 pumps (the pump distributing the mix of food and water to the tanks)
 
 **Reminder -- ZAF is modular and extra motor drivers can be added to accommodate additional pumps!** 
+
