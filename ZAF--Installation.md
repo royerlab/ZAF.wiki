@@ -2,6 +2,8 @@
 
 #### Installation on Arduino
 
+![](https://www.arduino.cc/en/uploads/Trademark/ArduinoCommunityLogo.png)
+
 The main sketch (controlbox) must be uploaded to both arduino megas. Nothing else needs to be done.
 
 #### Installation on Raspberry Pi
