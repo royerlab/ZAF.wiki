@@ -5,6 +5,7 @@ The pumps are the key elements to distribute the food and water mixture to the t
 ZAF is designed to be modular, and therefore the number of pumps can be modified. In our original design, presented here, we have two pumps, and each pump can deliver food to 8 tanks. So just by adding pumps the user can scale up ZAF for more tanks. In this section, we will describe how to position the pumps and the valves in ZAF. Please refer to the following schema for where to place them and attach with nylon [cables ties](https://www.mcmaster.com/cable-ties/cable-ties-and-mounts/cable-tie-assortments-6/). 
 
 In the presented system we have one valve and four pumps: 
+
 * Pump food 1 & Pump food 2 --> Two pump for the water and food distribution to the fish tanks (feeding up to 16 tanks).
 * Water in --> One pump to bring the water.
 * Mixing  --> One air pump to stir the food in the water. 
