@@ -4,7 +4,7 @@ The ZAF+ hardware is controlled by an arduino and a raspberry pi. Arduino is con
 
 ![](https://user-images.githubusercontent.com/45827938/105909230-26015f00-5fdc-11eb-8dbc-4390b6530ef8.png)
 
-One can find below the instructions for installation and usage of our software.
+One can find below the instructions to install and use our software.
 
 - [Installation](https://github.com/royerlab/ZAF/wiki/ZAF+-Installation)
 - [How to use](https://github.com/royerlab/ZAF/wiki/ZAF---How-to-use)
