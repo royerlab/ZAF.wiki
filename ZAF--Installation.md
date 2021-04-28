@@ -2,13 +2,13 @@
 
 #### Installation on Arduino
 
-<img src="https://www.arduino.cc/en/uploads/Trademark/ArduinoCommunityLogo.png" width="258">
+<img src="https://www.arduino.cc/en/uploads/Trademark/ArduinoCommunityLogo.png" height="158">
 
 The main sketch (controlbox) must be uploaded to both arduino megas. Nothing else needs to be done.
 
 #### Installation on Raspberry Pi
 
-<img src="https://www.raspberrypi.org/app/uploads/2011/10/Raspi-PGB001.png" width="258">
+<img src="https://www.raspberrypi.org/app/uploads/2011/10/Raspi-PGB001.png" height="158">
 
 
 ZAF+ code is written and tested on only Raspbian Buster >=10.
