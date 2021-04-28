@@ -9,6 +9,7 @@ Exact details on how one motor is connected are described in the following figur
 ![](https://user-images.githubusercontent.com/45827938/82384284-67b91f00-99e4-11ea-8efd-d052ede35fe0.png)
 
 In the [main diagram ](https://github.com/royerlab/ZAF/wiki/Electronics) you can find all the specific connections needed. To summarise:
+
 * One motor driver for the safety pump and air pump 
 * One motor driver for the solenoid valve and the water-in pump 
 * One motor driver to water out 1 and water out 2 pumps (the pump distributing the mix of food and water to the tanks)
