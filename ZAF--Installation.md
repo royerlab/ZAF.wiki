@@ -10,8 +10,13 @@ The [main sketch](https://github.com/royerlab/ZAF/tree/master/arduino/controlbox
 
 <a href="http://www.raspberrypi.org"><img src="https://www.raspberrypi.org/app/uploads/2011/10/Raspi-PGB001.png" height="158"></a>
 
-
 ZAF+ code is written and tested on only Raspbian Buster >=10.
+
+- To get started first download the Raspbian OS and burn it in your microSD card. We recommend doing this with the help of [Raspberry Pi Imager](https://www.raspberrypi.org/software/) which makes this process painless.
+
+- Then you need to get command line access to your Raspberry Pi. You can connect it to network and ssh into it or you can connect a monitor and keyboard to your Raspberry Pi and open the terminal.
+
+- After having access to Raspberry Pi terminal, follow the commands listed below one-by-one:
 
 ```bash
 # Install dependencies
@@ -26,3 +31,5 @@ cd Dev/prod/
 git clone https://github.com/royerlab/zaf.git
 cd zaf
 ```
+
+- Congratulations! You successfully installed ZAF+ software.
