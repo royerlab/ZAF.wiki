@@ -8,6 +8,8 @@ The main sketch (controlbox) must be uploaded to both arduino megas. Nothing els
 
 #### Installation on Raspberry Pi
 
+![](https://www.raspberrypi.org/app/uploads/2011/10/Raspi-PGB001.png)
+
 ZAF+ code is written and tested on only Raspbian Buster >=10.
 
 ```bash
