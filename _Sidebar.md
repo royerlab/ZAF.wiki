@@ -1,3 +1,5 @@
+## Table of contents
+
 * [Introduction](https://github.com/royerlab/ZAF/wiki/Introduction)
 
 ***
