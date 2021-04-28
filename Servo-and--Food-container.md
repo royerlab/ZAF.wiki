@@ -7,6 +7,7 @@ By combining the servo and a container with a slider opening you can adjust the 
 * Be cautious about the magnet orientation, the food container opening must be oriented toward the top when placed on the servo.
 * Fixed the servo on the robot body using Makerbeam headed bolt 
 * Done!
+
 ![](https://user-images.githubusercontent.com/45827938/81758463-bdd31300-9476-11ea-9fa0-b0681dcd6d98.png)
 
 
