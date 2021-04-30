@@ -1,4 +1,3 @@
-# Introduction
 
 ![ZAF+](https://user-images.githubusercontent.com/1870994/115090362-857b5680-9ec9-11eb-9445-9378e0e6fe54.png)
 
