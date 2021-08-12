@@ -12,7 +12,7 @@ In this schematic graph we indicate how to connect the different pumps and valve
 ![](https://user-images.githubusercontent.com/45827938/81996742-aaed4980-9602-11ea-8441-dbcf96d5c255.png)
 
 
-Keep in mind that you will need to keep all tube lengths equal, even for different tanks. Indeed, we want to ensure that the tubing resistance to water flow is equal across all lines so as to guarantee the equal distribution of food across all tanks.
+Keep in mind that you will need to keep all tube lengths equal, even for different tanks. Indeed, we want to ensure that the tubing resistance to water flow is equal across all lines so as to guarantee the equal distribution of food across all tanks. To avoid cable overcrowding the cable tie can be used to organise the tubes. 
 
 ### The water separator tubing panel
 
