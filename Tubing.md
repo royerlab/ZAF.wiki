@@ -22,6 +22,8 @@ The panel support is made of [polycarbonate plastic sheet](https://www.amazon.co
 
 Overall, it is easy to assemble the panel following the indications on the following figure (left panel). On the right it is a picture of the panel inside our facility. Finally, we fastened the panel using [velcro](https://www.uline.com/Product/Detail/S-5751/Velcro-Brand-Tape/Velcro-Brand-Combo-Industrial-Strips-Pack-2-x-15-Black) stripes.
 
+We recommend the users to evaluate the aspect of the tubes regularly (water separator panel as well as system) and replace the tubes when needed.   
+
 **Remember: all tube lines, must all have the same lengths**
 
 ![](https://user-images.githubusercontent.com/45827938/82101150-8d7eb500-96c0-11ea-92d5-c3d2b36314c2.png)
