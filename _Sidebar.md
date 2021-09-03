@@ -22,6 +22,8 @@
     * [Installation ](https://github.com/royerlab/ZAF/wiki/Installation)
     * [How to use ](https://github.com/royerlab/ZAF/wiki/How-to-use)
 
+* [Tips to scale up ZAF](https://github.com/royerlab/ZAF/wiki/Tips-to-scale-up-ZAF)
+
 
 ***
 
