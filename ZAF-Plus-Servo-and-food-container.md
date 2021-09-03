@@ -6,7 +6,7 @@ ZAF+ can control the quantity of food per tank, which is defined in the software
 
 Based on our dry food seller’s recommendations (we used the Gemma 500 from [Skretting ](https://zebrafish.skrettingusa.com/)), adult fish need around 15mg of food per day. Therefore, based on this number we calibrated our ZAF+ for:
 
-* Tiny - for 2 to 4 fish approx. 60mg of food delivery
-* Small - for 5 to 8 approx. 120mg of food delivery
-* Medium - for 9 to 14 approx. 220mg of food delivery
-* Large - 15 up to 20 approx. 315mg of food delivery
+* Tiny - for 2 to 4 fish approx. 100mg of food delivery
+* Small - for 5 to 8 approx. 200mg of food delivery
+* Medium - for 9 to 14 approx. 350mg of food delivery
+* Large - 15 up to 20 approx. 500mg of food delivery
