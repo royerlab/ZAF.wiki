@@ -6,7 +6,7 @@ Next you will need to connect Raspberry Pi to the [servo hat board ](https://www
  
 ### Servo Hat connection.
 
-Your servo hat sends PWM signals to the motor controllers to control of the pumps and valves. Other devices, such as the servo or safety pumps, can be directly controlled with 5V TTL lines directly from the servo hat. 
+Your servo hat sends PWM signals to the motor controllers to control the pumps and valves. Other devices, such as the servo or safety pumps, can be directly controlled with 5V TTL lines directly from the servo hat. 
 
 Next, we describe the connections between the electronics devices and the servo hat board:
 
