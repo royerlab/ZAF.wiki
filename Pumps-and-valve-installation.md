@@ -10,11 +10,10 @@ In the presented system we have one valve and four pumps:
 * Water in --> One pump to bring the water.
 * Mixing  --> One air pump to stir the food in the water. 
 * Air pump --> to mix the food and water.
-
 ![](https://user-images.githubusercontent.com/45827938/132414539-bdccf1c0-1af4-4b09-bee6-a5f140e95aec.png)
-![](https://user-images.githubusercontent.com/45827938/132414546-ab6513bb-0ea9-45fe-9054-bac2879c655f.png)
-
 * A. Model of the micro gears pump used, with the in and out pipe.
 * B. View of the three top pumps attached with nylon cable tie. 
 * C. Bottom pump and valve.
-
+![](https://user-images.githubusercontent.com/45827938/132414546-ab6513bb-0ea9-45fe-9054-bac2879c655f.png)
+![](https://user-images.githubusercontent.com/45827938/132418268-c47ed75e-1832-4206-b24a-28ee927b7dab.jpg)
+Top view of the pump area with the nylon cable tie.
