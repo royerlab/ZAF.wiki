@@ -13,7 +13,8 @@ The frame design is important because it will be the "body" of your feeder. The 
 
 There are many ways to use the Makerbeam steel brackets to construct your ZAF. In the following figure we give you an example of how to use the steel brackets to fortify the structure and build a custom support frame for the electronics. Do not hesitate to you use them intensively to get a robust structure.  
 
-![](https://user-images.githubusercontent.com/45827938/81756251-194dd280-9470-11ea-8555-d830b9828f8b.png)
+![](https://user-images.githubusercontent.com/45827938/132396960-5efc0a97-d26e-4fae-8fbb-4c70c40cc0d1.png)
+![](https://user-images.githubusercontent.com/45827938/132396974-896dbc4c-00c3-4098-b186-5f62e5402e38.png)
 
 - A. Corner of our ZAF frame with a corner cube.
 - B & C. Example of how to use the Makerbeam steel brackets to reinforce the structure.
