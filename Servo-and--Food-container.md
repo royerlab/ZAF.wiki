@@ -8,7 +8,8 @@ By combining the servo and a container with a slider opening you can adjust the 
 * Fixed the servo on the robot body using Makerbeam headed bolt 
 * Done!
 
-![](https://user-images.githubusercontent.com/45827938/81758463-bdd31300-9476-11ea-9fa0-b0681dcd6d98.png)
+![](https://user-images.githubusercontent.com/45827938/132410077-edde2368-e36f-4891-8560-aa956dded63f.png)
+![](https://user-images.githubusercontent.com/45827938/132410099-c6696cb2-d27c-4e37-bac6-6a5d7468a546.png)
 
 
 
