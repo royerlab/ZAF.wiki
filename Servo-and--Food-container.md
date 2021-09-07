@@ -10,7 +10,7 @@ By combining the servo and a container with a slider opening you can adjust the 
 
 ![](https://user-images.githubusercontent.com/45827938/132410077-edde2368-e36f-4891-8560-aa956dded63f.png)
 ![](https://user-images.githubusercontent.com/45827938/132410099-c6696cb2-d27c-4e37-bac6-6a5d7468a546.png)
-
+![](https://user-images.githubusercontent.com/45827938/132416800-5ad836b4-f3d6-4d8d-90c9-ba68d81e7bad.png)
 
 
  
