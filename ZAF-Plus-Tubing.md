@@ -10,3 +10,4 @@ The following schematic diagram represents the tubing connections between the di
 
 ![](https://user-images.githubusercontent.com/45827938/132420509-ea64365f-1a61-4de3-bcdb-3b2ddfdaeee3.jpg)
 ![](https://user-images.githubusercontent.com/45827938/132420587-45e3908b-4bf4-49f6-b5cb-b946f0eec24e.jpg)
+Example of manifolds tubing. 
