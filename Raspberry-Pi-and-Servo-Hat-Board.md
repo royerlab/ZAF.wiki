@@ -16,3 +16,5 @@ Next, we describe the connections between the electronics devices and the servo 
 
 * For the wires coming from the Motor controller connect the Input 1 and 3 (IN1 & IN3) to the raw "S", for signal, on the Servo hat. And the Input 2 and 4 (IN2 & IN4)on the ground "G". You can check the details on the motor drivers [page](https://github.com/royerlab/ZAF/wiki/Motor-drivers).
 * For the direct connection (water sensor, servo and safety pump), connect directly voltage plus and minus and the signal "S" on the servo hat board.
+
+![](https://user-images.githubusercontent.com/45827938/132418967-45206c0d-5b3c-4a3e-91f0-cf5b4c671359.jpg)
