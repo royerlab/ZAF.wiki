@@ -8,7 +8,7 @@ The electronics are comprised of four different components:
 * Several [motor controllers](https://www.amazon.com/Qunqi-2Packs-Controller-Stepper-Arduino/dp/B01M29YK5U/ref=sr_1_10?crid=1GJ9C2BSPIKLE&keywords=arduino+motor+shield&qid=1555286935&s=gateway&sprefix=arduino+motor%252Caps%252C190&sr=8-10) to control the various pumps.
 * [16 Relay Module](https://www.amazon.com/SainSmart-Channel-Acrylic-Arduino-Intelligent/dp/B01MT1MI8N/ref=sr_1_5?crid=3BA7SQAU4YHTD&keywords=arduino+mega+relay+shield&qid=1578684644&sprefix=arduino+mega+relay%2Caps%2C194&sr=8-5) interface board to drive current and control the valves.
 
-To summarize the wiring: the Raspberry Pi is connected directly to one Arduino Mega using a USB cable. The two Arduinos are daisy-chained via a serial connection (the whole design can be extended by daisy-chaining more arduinos). The Arduinos are connected the motor controllers through digital pins (PWM). The Arduinos control the opening of each individual valve through the 16 relay module. A 12V power supply (at least 10A best 20A) provides power to the electronics, expect the Raspberry Pi and the two Arduino Megas. 
+To summarize the wiring: the Raspberry Pi is connected directly to one Arduino Mega using a USB cable. The two Arduinos are daisy-chained via a serial connection (the whole design can be extended by daisy-chaining more arduinos). The Arduinos are connected the motor controllers through digital pins (PWM). The Arduinos control the opening of each individual valve through the 16 relay module. A 12V power supply (at least 10A best 20A) provides power to the electronics, except for the Raspberry Pi and the two Arduino Megas powered by the Raspberry Pi 5V. 
 
 The following figure summarises ZAF+ electronic connections:
 
