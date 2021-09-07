@@ -10,5 +10,5 @@ To maintain the tube inside the funnel we placed a [tube holder suction clips](h
 
 
 To prevent splashing and mitigate accidental leaks, the flask goes inside a [water containment tank](https://www.amazon.com/Aquarium-Tank-Molded-Plastic-Capacity/dp/B0787JKYKJ/ref=sr_1_38?keywords=aquarium+tank+plastic&qid=1555286577&s=gateway&sr=8-38). We used a [magnet](https://www.amazon.com/DIYMAG-Refrigerator-Magnets-Industrial-Whiteboard/dp/B07MV2MKD5/ref=sr_1_10?keywords=magnets&qid=1560203212&s=gateway&sr=8-10) anchor to maintain correctly the water container within the robot's frame. We glued two magnets on ZAF body and two magnets on the tank (be careful with the magnet's orientation!). Same [glue](https://www.amazon.com/Gorilla-Clear-Contact-Adhesive-Waterproof/dp/B06WGSRM4Z/ref=sr_1_2?crid=1Y4E4JWP9OA4A&dchild=1&keywords=gorilla+glue+clear+grip&qid=1589330368&sprefix=glue+clear+gr%2Caps%2C211&sr=8-2) used for the servo will work perfectly.
-![](https://user-images.githubusercontent.com/45827938/81879114-a52e3000-953e-11ea-96a9-0a715ef4f8c1.png)
+![](https://user-images.githubusercontent.com/45827938/132415124-ffa1d4bb-388c-43c0-aa99-d167d111a783.png)
 
