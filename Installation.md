@@ -18,6 +18,7 @@ You can basically get the ZAF source code by cloning our repository into your ra
 
 You can get ZAF source code by:
 ```bash
+pip install click
 git clone https://github.com/royerlab/ZAF.git
 ```
 
