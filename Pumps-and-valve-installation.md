@@ -17,3 +17,5 @@ In the presented system we have one valve and four pumps:
 ![](https://user-images.githubusercontent.com/45827938/132414546-ab6513bb-0ea9-45fe-9054-bac2879c655f.png)
 ![](https://user-images.githubusercontent.com/45827938/132418268-c47ed75e-1832-4206-b24a-28ee927b7dab.jpg)
 Top view of the pump area with the nylon cable tie.
+
+Note: Readers who would like replicate ZAF might have hard time finding the exactly same brand and model pumps and valves we've used. Readers can use different brand/model pumps and valves with same technical specifications with what we've have used. We've chosen to use pretty generic pumps and valves, hence, it should be easy to find replacements if needed.
