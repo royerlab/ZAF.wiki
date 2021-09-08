@@ -13,3 +13,5 @@ Importantly, in this version of ZAF+, each tank requires its own [12V water sole
 ![](https://user-images.githubusercontent.com/45827938/132420126-1245eb35-39c5-48ee-a353-f5f16725f9f5.png)
 * C. Valves mounted in series of 5 on rows
 * D. Fixation of an individual valve on a drilled Makerbeam 200mm
+
+Note: Readers who would like replicate ZAF might have hard time finding the exactly same brand and model pumps and valves we've used. Readers can use different brand/model pumps and valves with same technical specifications with what we've have used. We've chosen to use pretty generic pumps and valves, hence, it should be easy to find replacements if needed.
