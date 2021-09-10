@@ -5,8 +5,8 @@ You can also simply connect bigger pumps (similar to the one use in ZAF+) and th
 
 You will also need to adapt the code.
 
-- If you like to add a new pump, you need to first register the new pump in `Ctx` class we have in `python.zaf.ctx` submodule.
-- Then, you can go to `python.zaf.fishfeed` submodule and use the new pump at any point of the code you like.`
+- If you like to add a new pump, you need to first register the new pump in `Ctx` class we have in [`python.zaf.ctx`](https://github.com/royerlab/ZAF/blob/master/python/zaf/ctx.py) submodule.
+- Then, you can go to [`python.zaf.fishfeed`](https://github.com/royerlab/ZAF/blob/master/python/zaf/fishfeed.py) submodule and use the new pump at any point of the code you like.`
 - For instance if you added a new `water_in` pump, you can adapt your code to use two `water_in` pumps as shown below:
 ```python
 Ctx.pwm.setPWM(Ctx.water_in, 0, 4095)
