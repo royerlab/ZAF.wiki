@@ -5,8 +5,8 @@ There is also the possibility of mount extra Arduino Mega in the system by conne
 
 To scale up ZAF+, you will need to adapt the code too.
 
-- If you like to add a new pump, you need to first register the new pump in `Context` class we have in `python.zaf_plus.context` submodule.
-- Then, you can go to `python.zaf_plus.fishfeed` submodule and use the new pump at any point of the code you like.`
+- If you like to add a new pump, you need to first register the new pump in `Context` class we have in [`python.zaf_plus.context`](https://github.com/royerlab/ZAF/blob/master/python/zaf_plus/context.py) submodule.
+- Then, you can go to [`python.zaf_plus.fishfeed`](https://github.com/royerlab/ZAF/blob/master/python/zaf_plus/fishfeed.py) submodule and use the new pump at any point of the code you like.`
 - For instance if you added a new `water_in` pump, you can adapt your code to use two `water_in` pumps as shown below:
 ```python
 Ctx.pwm.setPWM(Ctx.water_in, 0, 4095)
