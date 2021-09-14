@@ -50,3 +50,5 @@
 * [Tips to scale up ZAF+](https://github.com/royerlab/ZAF/wiki/Tips-to-scale-up-ZAF-Plus)
 
 * [ZAF+ equipments ](https://github.com/royerlab/ZAF/wiki/ZAF-Plus-necessary-equipments)
+***
+* [Troubleshooting](https://github.com/royerlab/ZAF/wiki/Troubleshooting)
