@@ -24,7 +24,7 @@
 
 * [Tips to scale up ZAF](https://github.com/royerlab/ZAF/wiki/Tips-to-scale-up-ZAF)
 
-* 
+* [ZAF equipments](https://github.com/royerlab/ZAF/wiki/ZAF-necessary-equipments)
 
 
 ***
