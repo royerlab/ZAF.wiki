@@ -1,5 +1,3 @@
-# Home
-
 ![ZAF+](https://user-images.githubusercontent.com/1870994/115090362-857b5680-9ec9-11eb-9445-9378e0e6fe54.png)
 
 ZAF which stands for 'Zebrafish Automatic Feeding' is an easy to build device that can automate fish feeding for your fish facility with minimal supervision. ZAF is an open access project with both hardware and software designs openly provided. We give all instructions for building ZAF, leveraging only commercially available parts. ZAF is designed to be maximally accessible for non-experts in electronics, mechanics and robotics -- we avoided complex parts, 3D printing, advanced electronics and tried to keep the design simple. We are providing a general manual to build ZAF, but the design is modular and can be adapted to the users need and usage.
