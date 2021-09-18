@@ -1,3 +1,5 @@
+# Troubleshooting
+
 * In the following table we present solutions to the most common minor problems we encountered during ZAFs construction and during their operations. 
 
 * Overall ZAF has been tested for a period of 9 months and ZAF+ during 10 months. We never experiences any major problems!
